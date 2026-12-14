@@ -5,8 +5,8 @@ A web-based emergency reporting system developed during the Medathon Hackathon. 
 
 ## Live Demo
 
-[Reporting Interface] (https://qraidex.web.app/fan/)
-[Emergency Dashboard] (https://qraidex.web.app/dashboard/)
+[Reporting Interface](https://qraidex.web.app/fan/)
+[Emergency Dashboard](https://qraidex.web.app/dashboard/)
 
 ## Project Preview
 
