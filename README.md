@@ -1,7 +1,7 @@
 
 # QrAidex – Emergency Reporting System
 
-A web-based emergency reporting system developed during a Medathon. The platform aims to simplify emergency reporting at venues through QR codes and provide responders with a dashboard to monitor incoming reports.
+A web-based emergency reporting system developed during the Medathon Hackathon. The platform aims to simplify emergency reporting at venues through QR codes and provide responders with a dashboard to monitor incoming reports.
 
 ## Live Demo
 
@@ -48,4 +48,4 @@ A web-based emergency reporting system developed during a Medathon. The platform
 
 ## Project Context
 
-Developed as a collaborative project for a Medathon, focused on creating a digital solution for emergency reporting.
+Developed as a collaborative project for Medathon, focused on creating a digital solution for emergency reporting.
